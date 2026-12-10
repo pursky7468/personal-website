@@ -40,7 +40,7 @@ ROS 官方在 [REP 103](https://www.ros.org/reps/rep-0103.html) 定義了標準�
 
 ### 各層結構
 
-根據 [realsense-ros GitHub](https://github.com/IntelRealSense/realsense-ros) 和 [issue #1099](https://github.com/IntelRealSense/realsense-ros/issues/1099)，RealSense D435 的 TF 結構如下：
+根據 [realsense-ros GitHub](https://github.com/realsenseai/realsense-ros) 和 [issue #1099](https://github.com/realsenseai/realsense-ros/issues/1099)，RealSense D435 的 TF 結構如下：
 
 ```
 camera_link
@@ -66,7 +66,7 @@ camera_link
 
 #### `camera_link` → `camera_depth_frame`
 
-根據 [issue #497](https://github.com/IntelRealSense/realsense-ros/issues/497)：
+根據 [issue #497](https://github.com/realsenseai/realsense-ros/issues/497)：
 
 ```
 translation : (0, 0, 0)
@@ -83,7 +83,7 @@ rotation    : identity (0, 0, 0, 1)
 
 #### `camera_depth_frame` → `camera_depth_optical_frame`
 
-根據 [issue #1099](https://github.com/IntelRealSense/realsense-ros/issues/1099)：
+根據 [issue #1099](https://github.com/realsenseai/realsense-ros/issues/1099)：
 
 ```
 translation : (0, 0, 0)
@@ -241,7 +241,7 @@ ros2 run rviz2 rviz2
 ## 參考資料
 
 - [REP 103 — Standard Units of Measure and Coordinate Conventions](https://www.ros.org/reps/rep-0103.html)
-- [realsense-ros — GitHub Repository](https://github.com/IntelRealSense/realsense-ros)
-- [realsense-ros issue #497 — camera_link 與 camera_depth_frame 的關係](https://github.com/IntelRealSense/realsense-ros/issues/497)
-- [realsense-ros issue #1099 — Frame 方向的困惑（含 quaternion_optical 數值）](https://github.com/IntelRealSense/realsense-ros/issues/1099)
+- [realsense-ros — GitHub Repository](https://github.com/realsenseai/realsense-ros)
+- [realsense-ros issue #497 — camera_link 與 camera_depth_frame 的關係](https://github.com/realsenseai/realsense-ros/issues/497)
+- [realsense-ros issue #1099 — Frame 方向的困惑（含 quaternion_optical 數值）](https://github.com/realsenseai/realsense-ros/issues/1099)
 - [moveit_calibration issue #115 — TF 雙 parent 問題](https://github.com/ros-planning/moveit_calibration/issues/115)

@@ -40,7 +40,7 @@ Both are right-handed coordinate systems, but the axis directions are completely
 
 ### Layer structure
 
-Based on [realsense-ros GitHub](https://github.com/IntelRealSense/realsense-ros) and [issue #1099](https://github.com/IntelRealSense/realsense-ros/issues/1099), the TF structure for the RealSense D435 is:
+Based on [realsense-ros GitHub](https://github.com/realsenseai/realsense-ros) and [issue #1099](https://github.com/realsenseai/realsense-ros/issues/1099), the TF structure for the RealSense D435 is:
 
 ```
 camera_link
@@ -66,7 +66,7 @@ camera_link
 
 #### `camera_link` → `camera_depth_frame`
 
-Based on [issue #497](https://github.com/IntelRealSense/realsense-ros/issues/497):
+Based on [issue #497](https://github.com/realsenseai/realsense-ros/issues/497):
 
 ```
 translation : (0, 0, 0)
@@ -83,7 +83,7 @@ In the RealSense D435 ROS2 driver's runtime TF, the two completely overlap — t
 
 #### `camera_depth_frame` → `camera_depth_optical_frame`
 
-Based on [issue #1099](https://github.com/IntelRealSense/realsense-ros/issues/1099):
+Based on [issue #1099](https://github.com/realsenseai/realsense-ros/issues/1099):
 
 ```
 translation : (0, 0, 0)
@@ -241,7 +241,7 @@ ros2 run rviz2 rviz2
 ## References
 
 - [REP 103 — Standard Units of Measure and Coordinate Conventions](https://www.ros.org/reps/rep-0103.html)
-- [realsense-ros — GitHub Repository](https://github.com/IntelRealSense/realsense-ros)
-- [realsense-ros issue #497 — Relationship between camera_link and camera_depth_frame](https://github.com/IntelRealSense/realsense-ros/issues/497)
-- [realsense-ros issue #1099 — Frame orientation confusion (including quaternion_optical values)](https://github.com/IntelRealSense/realsense-ros/issues/1099)
+- [realsense-ros — GitHub Repository](https://github.com/realsenseai/realsense-ros)
+- [realsense-ros issue #497 — Relationship between camera_link and camera_depth_frame](https://github.com/realsenseai/realsense-ros/issues/497)
+- [realsense-ros issue #1099 — Frame orientation confusion (including quaternion_optical values)](https://github.com/realsenseai/realsense-ros/issues/1099)
 - [moveit_calibration issue #115 — TF dual-parent problem](https://github.com/ros-planning/moveit_calibration/issues/115)
