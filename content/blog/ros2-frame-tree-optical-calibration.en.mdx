@@ -196,7 +196,7 @@ static_tf.child_frame_id = 'camera_link'
 # transform value = v2r inverted one level (removes optical→depth rotation)
 ```
 
-**Do not publish `base_link → camera_depth_optical_frame` directly** — `camera_depth_optical_frame` would then have two parents (RealSense driver already publishes `camera_depth_frame → camera_depth_optical_frame`), corrupting the TF tree. Reference: [moveit_calibration issue #115](https://github.com/ros-planning/moveit_calibration/issues/115).
+**Do not publish `base_link → camera_depth_optical_frame` directly** — `camera_depth_optical_frame` would then have two parents (RealSense driver already publishes `camera_depth_frame → camera_depth_optical_frame`), corrupting the TF tree. Reference: [moveit_calibration issue #115](https://github.com/moveit/moveit_calibration/issues/115).
 
 ---
 
@@ -244,4 +244,4 @@ ros2 run rviz2 rviz2
 - [realsense-ros — GitHub Repository](https://github.com/realsenseai/realsense-ros)
 - [realsense-ros issue #497 — Relationship between camera_link and camera_depth_frame](https://github.com/realsenseai/realsense-ros/issues/497)
 - [realsense-ros issue #1099 — Frame orientation confusion (including quaternion_optical values)](https://github.com/realsenseai/realsense-ros/issues/1099)
-- [moveit_calibration issue #115 — TF dual-parent problem](https://github.com/ros-planning/moveit_calibration/issues/115)
+- [moveit_calibration issue #115 — TF dual-parent problem](https://github.com/moveit/moveit_calibration/issues/115)

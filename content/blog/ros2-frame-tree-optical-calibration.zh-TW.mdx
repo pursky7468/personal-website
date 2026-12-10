@@ -196,7 +196,7 @@ static_tf.child_frame_id = 'camera_link'
 # transform 值 = v2r 反推一層（消掉 optical→depth 的旋轉）
 ```
 
-**不要直接發佈 `base_link → camera_depth_optical_frame`**，否則 `camera_depth_optical_frame` 會有兩個 parent（RealSense driver 已經發佈了 `camera_depth_frame → camera_depth_optical_frame`），導致 TF tree 損毀。參考：[moveit_calibration issue #115](https://github.com/ros-planning/moveit_calibration/issues/115)。
+**不要直接發佈 `base_link → camera_depth_optical_frame`**，否則 `camera_depth_optical_frame` 會有兩個 parent（RealSense driver 已經發佈了 `camera_depth_frame → camera_depth_optical_frame`），導致 TF tree 損毀。參考：[moveit_calibration issue #115](https://github.com/moveit/moveit_calibration/issues/115)。
 
 ---
 
@@ -244,4 +244,4 @@ ros2 run rviz2 rviz2
 - [realsense-ros — GitHub Repository](https://github.com/realsenseai/realsense-ros)
 - [realsense-ros issue #497 — camera_link 與 camera_depth_frame 的關係](https://github.com/realsenseai/realsense-ros/issues/497)
 - [realsense-ros issue #1099 — Frame 方向的困惑（含 quaternion_optical 數值）](https://github.com/realsenseai/realsense-ros/issues/1099)
-- [moveit_calibration issue #115 — TF 雙 parent 問題](https://github.com/ros-planning/moveit_calibration/issues/115)
+- [moveit_calibration issue #115 — TF 雙 parent 問題](https://github.com/moveit/moveit_calibration/issues/115)
